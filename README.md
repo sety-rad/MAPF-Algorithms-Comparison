@@ -223,7 +223,7 @@ MAPF-Algorithms-Comparison/
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/MAPF-Algorithms-Comparison.git
+git clone https://github.com/sety-rad/MAPF-Algorithms-Comparison.git
 cd MAPF-Algorithms-Comparison
 ```
 
@@ -258,6 +258,34 @@ python -m experiments.plot_environment_results
 python -m experiments.plot_priority_results
 python -m experiments.plot_final_comparison
 ```
+## Testing and Validation
+
+The project includes 18 manually executed tests covering:
+
+| Component | Tests | Result |
+|---|---:|---|
+| A* Pathfinding | 5 | PASS |
+| Conflict Detection | 5 | PASS |
+| Conflict-Based Search | 4 | PASS |
+| Prioritized Planning | 4 | PASS |
+| **Total** | **18** | **PASS** |
+
+Test coverage includes:
+- Basic pathfinding and obstacle avoidance.
+- Vertex and edge constraint handling.
+- Waiting actions.
+- Vertex and edge conflict detection.
+- CBS conflict resolution.
+- Impossible scenario detection.
+- Prioritized Planning collision prevention.
+
+Run individual test modules using:
+
+```bash
+python -m tests.test_astar
+python -m tests.test_conflicts
+python -m tests.test_cbs
+python -m tests.test_prioritized_planning
 
 ## Limitations
 

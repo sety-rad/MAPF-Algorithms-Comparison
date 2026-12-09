@@ -319,7 +319,7 @@ python -m tests.test_astar
 python -m tests.test_conflicts
 python -m tests.test_cbs
 python -m tests.test_prioritized_planning
-
+```
 ## Limitations
 
 - Experiments are conducted on relatively small grid environments.

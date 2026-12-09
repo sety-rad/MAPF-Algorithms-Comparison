@@ -294,6 +294,39 @@ python -m tests.test_prioritized_planning
 - Performance may vary with random environment generation.
 - Prioritized Planning is sensitive to agent ordering.
 - CBS may require significantly more computation in challenging environments.
+## Experimental Results
+
+### Algorithm Comparison
+
+![Success Rate](experiments/results/success_rate_comparison.png)
+
+![Runtime](experiments/results/average_runtime_comparison.png)
+
+![Solution Cost](experiments/results/average_cost_comparison.png)
+
+### Environment Complexity
+
+![Environment Success](experiments/results/environment_success_rate.png)
+
+![Environment Runtime](experiments/results/environment_runtime.png)
+
+![Environment Cost](experiments/results/environment_cost.png)
+
+### Priority Ordering
+
+![Priority Success](experiments/results/priority_success_rate.png)
+
+![Priority Runtime](experiments/results/priority_runtime.png)
+
+![Priority Cost](experiments/results/priority_cost.png)
+
+### Scalability Analysis
+
+![Scalability Success](experiments/results/scalability_success_rate.png)
+
+![Scalability Runtime](experiments/results/scalability_runtime.png)
+
+![Scalability Cost](experiments/results/scalability_cost.png)
 
 ## Future Work
 

@@ -296,6 +296,39 @@ python -m tests.test_prioritized_planning
 - CBS may require significantly more computation in challenging environments.
 ## Experimental Results
 
+
+## Future Work
+
+- Evaluate larger grid environments.
+- Increase the number of experimental trials.
+- Investigate additional priority assignment strategies.
+- Explore improved conflict resolution techniques.
+- Evaluate more complex MAPF scenarios.
+
+## Conclusion
+
+This project provides an experimental comparison of Conflict-Based Search and Prioritized Planning under different environment conditions.
+
+The results highlight the influence of obstacle density, agent count, and priority ordering on solution quality and algorithm performance.
+
+Neither algorithm dominates in every tested scenario. The choice of algorithm depends on environment complexity, computational requirements, and the desired solution quality.
+
+## Technologies
+
+- Python
+- NumPy
+- Pandas
+- Matplotlib
+- A* Search
+- Conflict-Based Search
+- Multi-Agent Path Finding
+
+---
+
+**Project:** Multi-Agent Path Finding: Conflict-Based Search vs. Prioritized Planning under Varying Environment Conditions
+
+## Experimental Results
+
 ### Algorithm Comparison
 
 ![Success Rate](experiments/results/success_rate_comparison.png)
@@ -327,33 +360,3 @@ python -m tests.test_prioritized_planning
 ![Scalability Runtime](experiments/results/scalability_runtime.png)
 
 ![Scalability Cost](experiments/results/scalability_cost.png)
-
-## Future Work
-
-- Evaluate larger grid environments.
-- Increase the number of experimental trials.
-- Investigate additional priority assignment strategies.
-- Explore improved conflict resolution techniques.
-- Evaluate more complex MAPF scenarios.
-
-## Conclusion
-
-This project provides an experimental comparison of Conflict-Based Search and Prioritized Planning under different environment conditions.
-
-The results highlight the influence of obstacle density, agent count, and priority ordering on solution quality and algorithm performance.
-
-Neither algorithm dominates in every tested scenario. The choice of algorithm depends on environment complexity, computational requirements, and the desired solution quality.
-
-## Technologies
-
-- Python
-- NumPy
-- Pandas
-- Matplotlib
-- A* Search
-- Conflict-Based Search
-- Multi-Agent Path Finding
-
----
-
-**Project:** Multi-Agent Path Finding: Conflict-Based Search vs. Prioritized Planning under Varying Environment Conditions
